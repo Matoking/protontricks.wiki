@@ -1,1 +1,1 @@
-Welcome to the protontricks wiki!
+To browse custom scripts created for use with Protontricks, [check this page](https://github.com/Matoking/protontricks/wiki/Custom-scripts).
