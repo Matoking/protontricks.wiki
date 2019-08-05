@@ -12,7 +12,7 @@ While you're inside the shell, run the following commands to install Protontrick
 
 ```
 python3 -m pip install --user pipx
-.local/bin/pipx install protontricks
+.local/share/python/bin/pipx install protontricks
 curl https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks -o winetricks
 chmod +x winetricks
 ```
@@ -26,7 +26,7 @@ exit
 Finally, create an alias for the new Protontricks installation:
 
 ```
-echo "alias protontricks-flat='flatpak run --env=WINETRICKS=$HOME/winetricks --command=.local/bin/protontricks com.valvesoftware.Steam'" >> ~/.bashrc
+echo "alias protontricks-flat='flatpak run --env=WINETRICKS=$HOME/winetricks --env=STEAM_RUNTIME=0 --command=.local/bin/protontricks com.valvesoftware.Steam'" >> ~/.bashrc
 ```
 
 **You will need to restart any terminal emulators you have open for the alias to take effect.**
@@ -47,7 +47,7 @@ You can upgrade Protontricks and Winetricks by running the following commands:
 ```
 flatpak run --command=bash com.valvesoftware.Steam
 
-.local/bin/pipx upgrade protontricks
+.local/share/python/bin/pipx upgrade protontricks
 curl https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks -o winetricks
 
 # Exit the shell after upgrading
